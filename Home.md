@@ -1,1 +1,12 @@
-Welcome to the ee_indices wiki!
+## Bienvenu sur le wiki de ee_indices!
+
+Dans le cadre du cours d'automatisation des processus d'analyse spatiale du département de géographie à l'Université de Montréal, j'ai créé ce script permettant de faciliter l'analyse longitudinale d'indices spectraux.
+
+Le script permet de rajouter un nouvel outil dans la toolbox du logiciel open source QGIS.
+Il repose essentiellement sur l'API Earth Engine pour aller chercher les collections d'images appropriées et puis effectuer l'analyse de changement d'un indice de végétation.
+
+Ici vous retrouverez la **documentation** permettant de : 
+
+[Installer les prérequis et ajouter le script dans la Toolbox de Qgis](inputurl)
+
+[Comprendre les différents paramètres d'entrée et de sortie](inputurl)
