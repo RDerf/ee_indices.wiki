@@ -11,7 +11,7 @@ L'installateur prend forme d'un invite de commande. Il prend racine dans le doss
 
 Les modules nécessitant une installation préalable sont `ee` (Earth Engine Python API) et `geemap`
 
-`pip install ee geemap## `
+`pip install ee geemap`
 
 ## Installer le plugin Earth Engine 
 
