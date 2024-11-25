@@ -22,4 +22,6 @@ Pour télécharger le plugin, il faut accéder au répertoire de plugin dans qui
 
 Dans la barre de recherche, chercher le plugin Google Earth Engine puis cliquer sur `Installer l'extension`
 
-![qgis_install_extension](https://github.com/user-attachments/assets/35f1848a-654b-45ff-acbd-16eedec54674)
+![qgis_earth_engin_plugin](https://github.com/user-attachments/assets/999f1fbc-f878-4e23-a0cf-645962d6d767)
+
+
