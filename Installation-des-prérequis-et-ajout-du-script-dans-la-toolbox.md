@@ -9,10 +9,10 @@ L'installateur prend forme d'un invite de commande. Il prend racine dans le doss
 ![osgeo4w shell](https://github.com/user-attachments/assets/f3319ad0-79c3-45f6-b751-fe3eaf34c219)
 
 
-Les modules nécessitant une installation préalable sont `ee` (Earth Engine Python API) et `geemap`
+Lee module nécessitant une installation préalable est `geemap`
 
 La commande suivante permet d'installer Earth Engine API et Geemap dans l'environnement python de QGIS:
-`pip install ee geemap`
+`pip install geemap`
 
 ## Installer le plugin Earth Engine 
 
@@ -24,5 +24,12 @@ Pour télécharger le plugin, il faut accéder au répertoire de plugin dans qui
 Dans la barre de recherche, chercher le plugin Google Earth Engine puis cliquer sur `Installer l'extension`
 
 ![qgis_earth_engin_plugin](https://github.com/user-attachments/assets/999f1fbc-f878-4e23-a0cf-645962d6d767)
+
+Après avoir installer le plugin, il faut s'authentifier puis identifier le projet Earth Engine au travers des onglets suivant:
+
+![ee_plugin_signin](https://github.com/user-attachments/assets/d953de3f-faeb-41f7-b685-6ff122e9998b)
+
+Si vous n'avez pas de compte Earth Engine ou de projet, vous pouvez en faire un sur ce [lien](https://code.earthengine.google.com/register)
+
 
 
