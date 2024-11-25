@@ -9,8 +9,7 @@ L'installateur prend forme d'un invite de commande. Il prend racine dans le doss
 ![osgeo4w shell](https://github.com/user-attachments/assets/f3319ad0-79c3-45f6-b751-fe3eaf34c219)
 
 
-Les modules nécessitant une installation préalable sont `ee` (Earth Engine Python API) et `geemap`.
-On peut les installer dans l'invite de commande OSGeo4W par la commande suivante : 
+Les modules nécessitant une installation préalable sont `ee` (Earth Engine Python API) et `geemap`
 
 `pip install ee geemap## `
 
