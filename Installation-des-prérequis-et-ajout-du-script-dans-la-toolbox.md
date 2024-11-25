@@ -16,3 +16,10 @@ Les modules nécessitant une installation préalable sont `ee` (Earth Engine Pyt
 ## Installer le plugin Earth Engine 
 
 ### Télécharger le plugin
+Pour télécharger le plugin, il faut accéder au répertoire de plugin dans qui se situe dans l'onglet `Extension` puis `Installer/Gérer les extensions`
+
+![qgis_install_extension](https://github.com/user-attachments/assets/41f97ba2-f3c3-4701-87d4-f017293afd58)
+
+Dans la barre de recherche, chercher le plugin Google Earth Engine puis cliquer sur `Installer l'extension`
+
+![qgis_install_extension](https://github.com/user-attachments/assets/35f1848a-654b-45ff-acbd-16eedec54674)
