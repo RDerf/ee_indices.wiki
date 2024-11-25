@@ -7,6 +7,6 @@ Il repose essentiellement sur l'API Earth Engine pour aller chercher les collect
 
 Ici vous retrouverez la **documentation** permettant de : 
 
-[Installer les prérequis et ajouter le script dans la Toolbox de Qgis](inputurl)
+[Installer les prérequis et ajouter le script dans la Toolbox de Qgis](https://github.com/RDerf/ee_indices/wiki/Installation-des-pr%C3%A9requis-et-ajout-du-script-dans-la-toolbox)
 
 [Comprendre les différents paramètres d'entrée et de sortie](inputurl)
