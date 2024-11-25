@@ -32,4 +32,7 @@ Après avoir installer le plugin, il faut s'authentifier puis identifier le proj
 Si vous n'avez pas de compte Earth Engine ou de projet, vous pouvez en faire un sur ce [lien](https://code.earthengine.google.com/register)
 
 
+## Ajout du script dans la toolbox
 
+
+![qgis-addtoolnbox](https://github.com/user-attachments/assets/04825d97-3cfb-4aef-a92d-69bec598209c)
