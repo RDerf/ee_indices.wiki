@@ -11,6 +11,7 @@ L'installateur prend forme d'un invite de commande. Il prend racine dans le doss
 
 Les modules nécessitant une installation préalable sont `ee` (Earth Engine Python API) et `geemap`
 
+La commande suivante permet d'installer Earth Engine API et Geemap dans l'environnement python de QGIS:
 `pip install ee geemap`
 
 ## Installer le plugin Earth Engine 
