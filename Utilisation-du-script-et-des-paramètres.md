@@ -13,7 +13,9 @@ Le script va chercher une zone d'étude à partir d'une zone tampon centrée sur
 Pour faire l'analyse de changement d'un indice de végétation, le script va chercher la moyenne de valeur des pixels de chaque image sur 10 jours après la 1ere date et la seconde date. Après avoir calculer la valeur de l'indice, on soustrait les valeurs de la 1ere date à la seconde. Ainsi, la 1ere date doit être plus ancienne que la 2e, et le format doit être aaaa-mm-jj
 
 4.L'indice
+
 Plusieurs indices spectraux sont disponible : 
+
 ### Normalized Difference Vegetation Index `NDVI`
 
 
