@@ -16,19 +16,19 @@ Pour faire l'analyse de changement d'un indice de végétation, le script va che
 
 Plusieurs indices spectraux sont disponible : 
 
-### Normalized Difference Vegetation Index `NDVI`
+Normalized Difference Vegetation Index `NDVI`
 
 
-### Normalized Difference Water Index `NDWI`
+Normalized Difference Water Index `NDWI`
 
 
-### Normalized Difference Drought Index `NDDI`
+Normalized Difference Drought Index `NDDI`
 
 
-### Soil-Adjusted Vegetation Index `SAVI`
+Soil-Adjusted Vegetation Index `SAVI`
 
 
-### Enhanced Vegetation Index `EVI`
+Enhanced Vegetation Index `EVI`
 
 
 ## Les paramètres de sortie
