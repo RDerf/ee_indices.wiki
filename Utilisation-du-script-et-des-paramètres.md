@@ -1,4 +1,5 @@
-Input : 
+## Les paramètres d'entrée
+
 longitude
 latitude
 buffer distance
@@ -6,4 +7,4 @@ first date
 second date
 indice
 
-Output
+## Les paramètres de sortie
