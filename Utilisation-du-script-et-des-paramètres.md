@@ -15,6 +15,7 @@ Plusieurs indices spectraux sont disponible :
 ### Normalized Difference Vegetation Index `NDVI`
 
 `first_image = collection1.map(lambda img: img.normalizedDifference([bands1[1],bands1[2]]).rename(indice)).mean().clip(bounding_box)
+
  second_image = collection2.map(lambda img: img.normalizedDifference([bands2[1],bands2[2]]).rename(indice)).mean().clip(bounding_box)`
 
 ### Normalized Difference Water Index `NDWI`
@@ -29,6 +30,7 @@ Plusieurs indices spectraux sont disponible :
         'NDWI': img.normalizedDifference([bands1[1], bands1[2]]),
         'NDVI': img.normalizedDifference([bands1[0], bands1[1]])
     }).rename(indice)).mean().clip(bounding_box)
+
 
  second_image = collection2.map(lambda img: img.expression(
      '((NDWI - NDVI) / (NDWI + NDVI))', {
