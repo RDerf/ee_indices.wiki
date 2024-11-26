@@ -36,3 +36,7 @@ Si vous n'avez pas de compte Earth Engine ou de projet, vous pouvez en faire un 
 
 En suivant les indications sur l'image suivante, aller chercher l'emplacement ou le script est téléchargé sur votre machine. Le script sera automatiquement classé dans la toolbox en fonction des métadonnées
 ![qgis-addtoolnbox](https://github.com/user-attachments/assets/04825d97-3cfb-4aef-a92d-69bec598209c)
+
+Le script devrait maintenant apparaitre dans la toolbox, sous l'onglet script : 
+
+![toolbox_withscript](https://github.com/user-attachments/assets/4fa528e3-3115-437d-aef7-4aa151ddf03f)
