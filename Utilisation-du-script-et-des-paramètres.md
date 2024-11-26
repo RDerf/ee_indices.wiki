@@ -32,3 +32,7 @@ Enhanced Vegetation Index `EVI`
 
 
 ## Les paramètres de sortie
+
+1. Le chemin de sortie du raster
+
+L'utilisateur peut choisir d'enregistrer la couche en sortie dans un fichier temporaire ou de la télécharger sur son disque dur. Dans le cas échéant, il faut inscrire le chemin de sortie. 
