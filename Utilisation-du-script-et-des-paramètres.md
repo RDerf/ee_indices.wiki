@@ -14,37 +14,17 @@ Pour faire l'analyse de changement d'un indice de végétation, le script va che
 Plusieurs indices spectraux sont disponible : 
 ### Normalized Difference Vegetation Index `NDVI`
 
-`first_image = collection1.map(lambda img: img.normalizedDifference([bands1[1],bands1[2]]).rename(indice)).mean().clip(bounding_box)
-
- second_image = collection2.map(lambda img: img.normalizedDifference([bands2[1],bands2[2]]).rename(indice)).mean().clip(bounding_box)`
 
 ### Normalized Difference Water Index `NDWI`
 
-`first_image = collection1.map(lambda img: img.normalizedDifference([bands1[0],bands1[1]]).rename(indice)).mean().clip(bounding_box)
- second_image = collection2.map(lambda img: img.normalizedDifference([bands2[0],bands2[1]]).rename(indice)).mean().clip(bounding_box)`
 
 ### Normalized Difference Drought Index `NDDI`
 
-`first_image = collection1.map(lambda img: img.expression(
-    '((NDWI - NDVI) / (NDWI + NDVI))', {
-        'NDWI': img.normalizedDifference([bands1[1], bands1[2]]),
-        'NDVI': img.normalizedDifference([bands1[0], bands1[1]])
-    }).rename(indice)).mean().clip(bounding_box)
-
-
- second_image = collection2.map(lambda img: img.expression(
-     '((NDWI - NDVI) / (NDWI + NDVI))', {
-         'NDWI': img.normalizedDifference([bands2[1], bands2[2]]),
-         'NDVI': img.normalizedDifference([bands2[0], bands2[1]])
-     }).rename(indice)).mean().clip(bounding_box)`
 
 ### Soil-Adjusted Vegetation Index `SAVI`
 
 
-
-
 ### Enhanced Vegetation Index `EVI`
-
 
 
 ## Les paramètres de sortie
